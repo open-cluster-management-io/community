@@ -7,6 +7,7 @@ We enthusiastically welcome contributors to create addons, whether within or out
 
 
 * Amrutha Harikumar (Guidewire Software, @amrcoder)
+* Anne Lau (Salesforce, @annelaucg)
 * August Simonelli (Red Hat, @augustrh)
 * Ben Perry (Saturn Cloud, @bhperry)
 * Chunlin Yang (Red Hat, @clyang82)
@@ -55,6 +56,7 @@ We enthusiastically welcome contributors to create addons, whether within or out
         * Ramesh Krishna
         * Suvaansh Kumar
     * `work`
+        * Anne Lau
         * Ben Perry
         * Le Yang
         * Jian Zhu
